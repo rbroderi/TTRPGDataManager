@@ -47,7 +47,7 @@ dev = [
     "types-pyautogui>=0.9.3.20241230",
     "types-pygments>=2.19.0.20251121",
     "types-pyyaml>=6.0.12.20250915",
-    "types-requests>=2.32.4.20250913",
+    "types-requests>=2.33.0.20260408",
 ]
 
 [build-system]
